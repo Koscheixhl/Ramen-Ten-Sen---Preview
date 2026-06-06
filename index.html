@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ten & Sen | A Taste of Hokkaido in Perth</title>
+  <meta name="description" content="Perth's First Tokyo Spice Ramen. Sister restaurant of Rojiura Curry Samurai. Taste authentic Hokkaido spice ramen in Leederville.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ MOBILE NAV DRAWER ══ -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#story"       onclick="closeMobileNav()">Our Story</a>
+    <a href="#menu"        onclick="closeMobileNav()">Menu</a>
+    <a href="#reservation" onclick="closeMobileNav()">Book a Table</a>
+    <a href="#location"    onclick="closeMobileNav()">Location</a>
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header id="header">
+    <div class="container navbar">
+      <a href="#hero" class="logo">
+        <img src="assets/logo/logo_white_transparent.svg" alt="Ten & Sen Logo" class="logo-icon">
+        <span>TEN & SEN</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="nav-links">
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Book a Table</a>
+        <a href="#location">Location</a>
+      </nav>
+
+      <!-- Hamburger (mobile only) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══ HERO SECTION ══ -->
+  <section id="hero" class="hero">
+    <!-- Background photo with CSS Ken Burns pan -->
+    <img
+      src="assets/images/hero_ramen_1780653564950.png"
+      alt="Steaming Hokkaido Spice Ramen"
+      class="hero-bg"
+    >
+    <!-- Layered gradient + vignette overlay -->
+    <div class="hero-overlay"></div>
+    <!-- Warm atmospheric glow (chili-colored radial) -->
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <!-- Japanese label with gold glow -->
+      <span class="hero-eyebrow hero-jp-glow">北海道スパイスラーメン</span>
+      <h1>A Taste of <em>Hokkaido</em><br>in Perth</h1>
+      <p>Perth's first Tokyo Spice Ramen experience — rich broths, fragrant spice tare, and the warmth of Hokkaido, served every sitting.</p>
+      <a href="#reservation" class="btn">Book a Table</a>
+    </div>
+
+
+  </section>
+
+  <!-- ══ STORY / VIBE SECTION ══ -->
+  <section id="story" class="story">
+    <div class="container story-grid">
+
+      <!-- Image — slides in from left -->
+      <div class="story-image slide-up">
+        <img src="assets/images/Ext Restaurant.jpg" alt="Ten & Sen Restaurant Exterior">
+      </div>
+
+      <!-- Copy — staggered fade-in on scroll -->
+      <div class="story-content reveal-stagger">
+        <!-- Kanji watermark -->
+        <span class="story-kanji">伝承</span>
+        <span class="section-subtitle">Our Heritage</span>
+        <h2>Sister Restaurant of <br><em>Rojiura Curry Samurai</em></h2>
+        <p>Born from the culinary traditions of Hokkaido, Ten & Sen brings the authentic taste of Tokyo Spice Ramen to Perth. As the sister restaurant to the beloved Rojiura Curry Samurai, we share a dedication to deep, complex flavours and meticulous craftsmanship.</p>
+        <p>Our signature broth is simmered for hours to extract maximum umami, blended with our secret house spice tare. Step inside and let us transport you to the lantern-lit alleys of Hokkaido.</p>
+
+        <!-- Stat blocks — compact -->
+        <div class="story-stats story-stats--compact reveal-stagger">
+          <div class="stat-block">
+            <div class="stat-num">北海道</div>
+            <div class="stat-label">Hokkaido Origin</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-num">WA</div>
+            <div class="stat-label">Local Produce</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-num">Spice</div>
+            <div class="stat-label">Signature Tare</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-num">747</div>
+            <div class="stat-label">Newcastle St</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ MENU SECTION ══ -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-subtitle">食べ物 · The Menu</span>
+        <h2 class="section-title">Crafted to Order,<br>Served with Intention</h2>
+        <p style="color:var(--cream-dim);font-size:0.88rem;margin-top:-0.5rem;margin-bottom:0;">GF noodle option available (+$3.5) &nbsp;·&nbsp; 10% Sunday &nbsp;·&nbsp; 15% Public Holiday surcharge applies.</p>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-target="ramen-menu">Ramen</button>
+        <button class="tab-btn" data-target="sides-menu">Tapas</button>
+        <button class="tab-btn" data-target="drinks-menu">Drinks</button>
+        <button class="tab-btn" data-target="extras-menu">Extras</button>
+      </div>
+
+      <!-- ── RAMEN TAB ── -->
+      <div id="ramen-menu" class="menu-content active">
+        <div class="menu-grid menu-grid--full">
+
+          <!-- Featured item with photo -->
+          <div class="menu-item featured">
+            <img src="assets/images/menu_spice_ramen_1780653586526.png" alt="Hokkaido Miso Ramen">
+            <div class="item-details">
+              <div class="item-header">
+                <h3 class="item-name">Hokkaido Miso Ramen <span class="item-badge">Signature</span></h3>
+                <span class="item-price">$XX</span>
+              </div>
+              <p class="item-desc">A rich pork broth enriched with our house-made pork miso and a touch of chicken shoyu, delivering deep, aromatic Hokkaido-style richness. The bowl that started it all.</p>
+            </div>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Kiwami Shio Ramen</h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">Crystal-clear bonito broth layered with our signature shio tare, delivering a clean, gentle sweetness and a refined, cooling finish.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Golden Corn Chicken Ramen</h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">A whole-chicken and WA corn broth with a smooth, natural sweetness, topped with a light red capsicum foam for a refreshing lift.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Vegetable Ramen</h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">A rich yet clean shiitake and konbu broth enriched with tomato and soy milk, finished with fresh seasonal WA vegetables.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Spice Maze-soba <span class="item-badge">Chilled</span></h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">A brothless-style ramen layered with fragrant spices, chewy thick noodles, and fresh coriander. Add a squeeze of lemon halfway through for a refreshing lift.</p>
+          </div>
+
+        </div>
+        <p class="menu-note">White Rice Noodles (GF) available as a substitute for any ramen — add $3.50.</p>
+        <div class="menu-cta">
+          <a href="menu.html" class="btn-outline">View Our Full Menu ↗</a>
+        </div>
+      </div>
+
+      <!-- ── TAPAS TAB ── -->
+      <div id="sides-menu" class="menu-content">
+        <div class="menu-grid menu-grid--full">
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Zangi <span class="item-badge">GF</span></h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">3pc Hokkaido-style deep-fried chicken karaage, house-made lacto-fermented cabbage, spice mayo sauce, veggies with lemon sauce.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Octopus Zangi <span class="item-badge">GF</span></h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">Fremantle octopus deep-fried karaage, house-made lacto-fermented cabbage, veggies with lemon sauce, lime, semi-dried parsley.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Spice Gyoza</h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">5pc pork gyoza, fragrant spice miso sauce, chives, red chili.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Garlic Broccoli <span class="item-badge">GF</span></h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">Deep-fried broccoli, house-made lacto-fermented cabbage, veggies with lemon sauce, lime.</p>
+          </div>
+
+        </div>
+        <p class="menu-note">...and more seasonal tapas — ask our staff for today's specials.</p>
+      </div>
+
+      <!-- ── DRINKS TAB ── -->
+      <div id="drinks-menu" class="menu-content">
+        <div class="menu-grid">
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Sapporo</h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">Premium Lager, Sapporo, 5%, 330ml.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Premium Malt's</h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">On tap, Japanese Ale, Suntory, 5.5%, 285ml.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Yoyogi</h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">Premium Pale Ale, Hokkaido Ale, 4.5%, 330ml.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Otokoyama Sake</h3>
+              <span class="item-price">$XX / $XX</span>
+            </div>
+            <p class="item-desc">Tokubetsu Junmai, premium pure rice sake, 15.5%. Refreshing lightness with vivid acidity. Hokkaido. 180ml / 300ml.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Nikka Black Clear <span class="item-badge">Whisky</span></h3>
+              <span class="item-price">$XX</span>
+            </div>
+            <p class="item-desc">Blended Japanese whisky, Hokkaido, 40%. 30ml. Perfect with soda or neat. Soda +$X.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Hokkaido Corn Tea</h3>
+              <span class="item-price">$X</span>
+            </div>
+            <p class="item-desc">Served hot or cold. A signature non-alcoholic house drink.</p>
+          </div>
+
+        </div>
+        <p class="menu-note">BYO available — Wine only, $X per bottle (up to 750ml). Full drinks list available in-restaurant.</p>
+      </div>
+
+      <!-- ── EXTRAS TAB ── -->
+      <div id="extras-menu" class="menu-content">
+        <div class="menu-grid">
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Seasoned Egg (Ajitama)</h3>
+              <span class="item-price">$X.X</span>
+            </div>
+            <p class="item-desc">House-marinated soft-boiled egg. GF.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Chashu Roasted Pork / Slow-Cooked Chicken</h3>
+              <span class="item-price">ea $X</span>
+            </div>
+            <p class="item-desc">Extra protein topping. GF.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Kaedama — Noodle Refill</h3>
+              <span class="item-price">$X</span>
+            </div>
+            <p class="item-desc">A second serving of noodles added to your remaining broth.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Chashu Mayo Bowl <span class="item-badge">GF</span></h3>
+              <span class="item-price">$X</span>
+            </div>
+            <p class="item-desc">Pork chashu with creamy mayo on Hokkaido brand steam rice.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">Steam Rice</h3>
+              <span class="item-price">$X</span>
+            </div>
+            <p class="item-desc">Hokkaido brand rice. GF.</p>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-header">
+              <h3 class="item-name">GF White Rice Noodles</h3>
+              <span class="item-price">+$3.5</span>
+            </div>
+            <p class="item-desc">Substitute any ramen noodle for white rice noodles (gluten-free).</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ RESERVATION SECTION ══ -->
+  <section id="reservation" class="reservation">
+    <div class="container">
+
+      <!-- Info side -->
+      <div class="res-info reveal">
+        <span class="section-subtitle">予約 · Reserve</span>
+        <h2>Book Your Table</h2>
+        <p>Secure your seat at Ten & Sen. We'll confirm your reservation within 24 hours. For parties larger than 6, please contact us directly.</p>
+        <p style="font-size:0.82rem;color:var(--muted);">15% Public Holiday surcharge applies to all food &amp; beverage.</p>
+
+        <div class="res-contact">
+          <p><strong>Need help?</strong></p>
+          <p>Call us at +61 8 9314 7113</p>
+          <p>hello@tenandsen.com.au</p>
+        </div>
+      </div>
+
+      <!-- Form side -->
+      <div class="res-form-wrap reveal">
+        <div class="res-form" id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-fname">First Name</label>
+              <input type="text" id="res-fname" class="form-control" placeholder="Hiroshi" required>
+            </div>
+            <div class="form-group">
+              <label for="res-lname">Last Name</label>
+              <input type="text" id="res-lname" class="form-control" placeholder="Tanaka" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-email">Email</label>
+              <input type="email" id="res-email" class="form-control" placeholder="hello@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Phone</label>
+              <input type="tel" id="res-phone" class="form-control" placeholder="+61 4XX XXX XXX">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Date</label>
+              <input type="date" id="res-date" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="res-time">Time</label>
+              <select id="res-time" class="form-control" required>
+                <option value="">Select a time</option>
+                <optgroup label="Lunch">
+                  <option value="11:30">11:30 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="12:30">12:30 PM</option>
+                  <option value="13:00">1:00 PM</option>
+                  <option value="13:30">1:30 PM</option>
+                  <option value="14:00">2:00 PM</option>
+                </optgroup>
+                <optgroup label="Dinner">
+                  <option value="17:30">5:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-guests">Guests</label>
+              <select id="res-guests" class="form-control" required>
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="6+">6+ guests (contact us)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-occasion">Occasion</label>
+              <select id="res-occasion" class="form-control">
+                <option value="">No special occasion</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Business dinner</option>
+                <option>Date night</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn" id="reserveBtn">Confirm Reservation</button>
+          <p class="form-disclaimer">By booking you agree to our cancellation policy. We'll send a confirmation email within 24 hours.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ LOCATION & HOURS ══ -->
+  <section id="location" class="location-section">
+    <div class="container">
+      <div class="location-grid">
+
+        <div class="location-info reveal">
+          <span class="section-subtitle">場所 · Find Us</span>
+          <h2>In the Heart of<br>Leederville</h2>
+
+          <div class="info-block">
+            <h3>Address</h3>
+            <p>747 Newcastle Street</p>
+            <p>Leederville, WA 6007</p>
+            <p>Perth, Australia</p>
+          </div>
+
+          <div class="info-block">
+            <h3>Opening Hours</h3>
+            <table class="hours-table">
+              <tr>
+                <td><strong>Monday – Tuesday</strong></td>
+                <td>Closed</td>
+              </tr>
+              <tr>
+                <td><strong>Wednesday – Sunday</strong></td>
+                <td>Lunch 11:30 – 14:30</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td>Dinner 17:30 – 21:00</td>
+              </tr>
+            </table>
+            <span class="surcharge-pill">10% Sunday · 15% Public Holiday surcharge</span>
+          </div>
+
+          <div class="info-block">
+            <h3>Contact</h3>
+            <p>hello@tenandsen.com.au</p>
+            <p>+61 8 9314 7113</p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ══ INSTAGRAM FEED ══ -->
+  <section id="instagram" class="instagram">
+    <div class="container">
+      <div class="ig-header reveal">
+        <div>
+          <span class="section-subtitle">Social · Follow Along</span>
+          <h2 class="section-title" style="font-size:clamp(1.8rem,3vw,2.4rem)">@ten_and_sen.perth</h2>
+        </div>
+        <a href="https://instagram.com/ten_and_sen.perth" target="_blank" rel="noopener" class="ig-logo-link" aria-label="Follow us on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+      </div>
+
+      <div class="ig-grid reveal">
+        <!-- Replace src with real Instagram photos when available -->
+        <a href="https://instagram.com/ten_and_sen.perth" target="_blank" class="ig-item">
+          <img src="assets/images/ig_1_1780653598660.png" alt="Ten & Sen Instagram post 1">
+          <div class="ig-overlay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </div>
+        </a>
+        <a href="https://instagram.com/ten_and_sen.perth" target="_blank" class="ig-item">
+          <img src="assets/images/menu_spice_ramen_1780653586526.png" alt="Ten & Sen Instagram post 2">
+          <div class="ig-overlay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </div>
+        </a>
+        <a href="https://instagram.com/ten_and_sen.perth" target="_blank" class="ig-item">
+          <img src="assets/images/ig_2_1780653610791.png" alt="Ten & Sen Instagram post 3">
+          <div class="ig-overlay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </div>
+        </a>
+        <a href="https://instagram.com/ten_and_sen.perth" target="_blank" class="ig-item">
+          <img src="assets/images/hero_ramen_1780653564950.png" alt="Ten & Sen Instagram post 4">
+          <div class="ig-overlay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-logo">TEN &amp; SEN</div>
+      <div class="footer-tagline">Hokkaido Spice Ramen · Leederville, Perth WA</div>
+      <nav class="footer-links">
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Reservations</a>
+        <a href="#location">Location</a>
+        <a href="https://instagram.com/ten_and_sen.perth" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="footer-text">&copy; 2026 Ten & Sen Perth. All rights reserved. &nbsp;·&nbsp; 747 Newcastle St, Leederville WA 6007</p>
+      <p class="footer-watermark">Created by Human Strategic Lab</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
